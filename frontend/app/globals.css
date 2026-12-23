@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F5F6F5;
+  color: #222222;
+  font-family: Arial, sans-serif;
+}
+
+input, textarea {
+  font: inherit;
+}
+
+button, a {
+  transition: background-color 0.15s ease;
+}

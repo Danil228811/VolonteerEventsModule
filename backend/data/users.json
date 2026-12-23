@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "kolesnikov_danila",
+        "email": "kolesnikov_danila1234567@gmail.com",
+        "passwordHash": "a6042dc88a988857c8c7311ba64d86eee02ebf9c6e10173e350f1377b8e39c52",
+        "role": "volunteer"
+    },
+    {
+        "id": 2,
+        "name": "alexander_ivanov",
+        "email": "alexander_ivanov1234567@gmail.com",
+        "passwordHash": "e8297194425d95dedadf80095c1396565253bb929c3ca11597e472fe42d87252",
+        "role": "organizer"
+    }
+]
