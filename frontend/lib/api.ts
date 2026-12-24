@@ -1,7 +1,12 @@
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
+const API_URL =
+  process.env.NEXT_PUBLIC_API_URL ||
+  "https://volonteereventsmodule.onrender.com";
 
-export async function apiRequest(path: string, options: RequestInit = {}) {
+export async function apiRequest(
+  path: string,
+  options: RequestInit = {}
+) {
   let userId: number | null = null;
 
   if (typeof window !== "undefined") {
@@ -38,6 +43,7 @@ export async function apiRequest(path: string, options: RequestInit = {}) {
   }
 
   if (response.status === 204) return null;
+
   return response.json();
 }
 
