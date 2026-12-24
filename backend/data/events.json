@@ -1,1 +1,13 @@
-[]
+[
+    {
+        "id": 1,
+        "title": "Тестовое мероприятие",
+        "description": "Для проверки в postman",
+        "eventDate": "2026-12-23",
+        "location": "Альметьевск",
+        "participantLimit": 1,
+        "registeredCount": 1,
+        "status": "active",
+        "organizer_id": 2
+    }
+]
