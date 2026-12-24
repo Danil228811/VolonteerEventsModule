@@ -12,5 +12,12 @@
         "email": "alexander_ivanov1234567@gmail.com",
         "passwordHash": "e8297194425d95dedadf80095c1396565253bb929c3ca11597e472fe42d87252",
         "role": "organizer"
+    },
+    {
+        "id": 3,
+        "name": "alexey_smirnov",
+        "email": "alexey_smirnov1234567@gmail.com",
+        "passwordHash": "d125c4fb8c87dde08f95bb362866b19837b4f96c95bd411ca4e9637b9ed47697",
+        "role": "volunteer"
     }
 ]
